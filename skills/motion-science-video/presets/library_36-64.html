@@ -1,0 +1,38 @@
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:JBM;src:url(fonts/jetbrains-mono-latin-400-normal.woff2)}
+@font-face{font-family:JBM;font-weight:700;src:url(fonts/jetbrains-mono-latin-700-normal.woff2)}
+@font-face{font-family:BC;font-weight:500;src:url(fonts/barlow-condensed-latin-500-normal.woff2)}
+@font-face{font-family:BC;font-weight:700;src:url(fonts/barlow-condensed-latin-700-normal.woff2)}
+@font-face{font-family:BC;font-weight:800;src:url(fonts/barlow-condensed-latin-800-normal.woff2)}
+:root{--y:#FFC83D;--w:#f2f2f2;--g:#9d9ca3;--d:#5d5c63;--hl:rgba(255,255,255,.22)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1920px;height:1080px;overflow:hidden;background:#2a292d;font-family:"Noto Sans CJK SC";color:var(--w)}
+.bgd{position:absolute;inset:-300px;background:#2a292d;background-image:radial-gradient(#3c3b41 2.6px,transparent 3.2px);background-size:64px 64px;background-position:300px 300px}
+.stage{position:absolute;inset:0;perspective:1800px}
+.fx{position:absolute;left:0;top:0;width:1920px;height:1080px;visibility:hidden;transform-origin:50% 50%}
+.a{position:absolute;left:0;top:0;transform-origin:50% 50%}
+.mono{font-family:JBM,monospace}.cond{font-family:BC,"Noto Sans CJK SC"}
+.big{font-weight:900;white-space:nowrap;line-height:1}
+.mi{font-family:JBM;font-size:15px;color:var(--g);letter-spacing:3px;white-space:nowrap;text-transform:uppercase}
+.tg{display:flex;align-items:center;gap:12px;white-space:nowrap;padding:8px 16px 8px 12px;border:1.5px solid var(--hl);background:rgba(30,30,33,.72)}
+.tg b{width:10px;height:10px;background:var(--y);display:inline-block}
+.tg .c{font-size:26px;font-weight:700}.tg .e{font-family:JBM;font-size:13px;color:var(--g);letter-spacing:2px;margin-left:4px}
+.tg.on{border-color:var(--y)}
+.panel{border:1.5px solid var(--hl);background:rgba(28,28,31,.78);padding:18px 22px;white-space:nowrap}
+.kv{display:flex;justify-content:space-between;gap:30px;font-family:JBM;font-size:17px;line-height:1.9}.kv span:first-child{color:var(--g)}
+.vc{overflow:hidden;border:1.5px solid var(--hl);background:#111;border-radius:26px;box-shadow:0 30px 60px rgba(0,0,0,.45)}.vc img{width:100%;height:100%;object-fit:cover;display:block}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 50%,rgba(0,0,0,.6) 100%)}
+#grain{position:absolute;inset:0;width:1920px;height:1080px;opacity:.07;mix-blend-mode:overlay}
+#chrome{position:absolute;inset:0;pointer-events:none}
+</style></head><body>
+<div class="bgd" id="bg"></div>
+<div class="stage" id="stage"></div>
+<svg id="chrome" width="1920" height="1080"></svg>
+<div id="hd" class="a" style="white-space:nowrap"><div class="mi" id="hdi" style="color:var(--y)"></div><div id="hdt" style="font-size:34px;font-weight:800;margin-top:6px"></div><div class="mi" id="hde" style="margin-top:4px;font-size:13px"></div></div>
+<div id="tr" class="a mi" style="font-size:13px;text-align:right"></div>
+<div id="tc" class="a mono" style="font-size:18px;color:var(--g);letter-spacing:2px"></div>
+<div id="br" class="a mi" style="font-size:13px"></div>
+<canvas id="grain" width="960" height="540"></canvas><div id="vig"></div>
+<script src="geo.js"></script><script src="lib/three.min.js"></script>
+<script src="premium_36-64.js"></script>
+</body></html>

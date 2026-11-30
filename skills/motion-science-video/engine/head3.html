@@ -1,0 +1,30 @@
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:JBM;src:url(fonts/jetbrains-mono-latin-400-normal.woff2)}
+@font-face{font-family:BC;font-weight:800;src:url(fonts/barlow-condensed-latin-800-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1920px;height:1080px;overflow:hidden;background:#000;font-family:"Noto Sans CJK SC";-webkit-font-smoothing:antialiased}
+#view{position:absolute;inset:0;perspective:2400px;perspective-origin:50% 50%;overflow:hidden}
+.sc{position:absolute;left:0;top:0;width:1920px;height:1080px;display:none;overflow:hidden;color:var(--ink);background:var(--base)}
+.bgl{position:absolute;inset:0;overflow:hidden}
+.cam{position:absolute;inset:0;transform-style:preserve-3d;transform-origin:960px 540px}
+.lay{position:absolute;inset:0;transform-style:preserve-3d}
+.a{position:absolute;left:0;top:0;transform-origin:50% 50%;white-space:nowrap}
+.kick{font-family:JBM;font-size:18px;letter-spacing:4px;text-transform:uppercase;color:var(--sub)}
+.h0{font-size:112px;font-weight:900;line-height:1;letter-spacing:-1px}
+.h1{font-size:72px;font-weight:900;line-height:1.05}
+.h2{font-size:48px;font-weight:800;line-height:1.15}
+.p{font-size:32px;font-weight:500;color:var(--sub)}
+.num{font-family:BC;font-weight:800;line-height:.88;letter-spacing:-1px}
+.acc{color:var(--acc)}
+.hair{height:1.5px;background:var(--line)}
+.chip{display:flex;align-items:center;gap:14px;height:64px;padding:0 26px 0 14px;border-radius:32px;background:var(--card);border:1.5px solid var(--cardb);box-shadow:var(--shadow);font-size:28px;font-weight:700}
+.chip b{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 22px BC;color:var(--onacc);background:var(--acc);flex:none}
+.panel{background:var(--card);border:1.5px solid var(--cardb);border-radius:22px;box-shadow:var(--shadow);padding:26px 30px}
+.kv{display:flex;justify-content:space-between;gap:40px;font-family:JBM;font-size:20px;line-height:2}.kv span:first-child{color:var(--sub)}
+.card{position:absolute;left:0;top:0;overflow:hidden;border-radius:26px;background:#111;border:1.5px solid var(--cardb);box-shadow:var(--shadow)}
+.card img{position:absolute;left:0;top:0;display:block;max-width:none}
+svg{overflow:visible}
+#ovl{position:absolute;inset:0;pointer-events:none;z-index:9999}
+</style></head><body>
+<div id="view"></div><div id="ovl"></div>
+<script src="tl.js"></script><script src="engine3.js"></script>
